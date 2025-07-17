@@ -172,7 +172,7 @@ These changes will do a lot for stretching out your career.
 - Ladders moved to earlier nodes overall.
 - Docking Ports and Decouplers shifted to follow the general flow of fuel tanks and engines size increases, now more granular.
 - Created new "Tiny Basic Fin" part intended for 0.6m profiles. Available at Start.
-##  Resource Exploitation**
+##  Resource Exploitation
 
 01\. M700 Scanner
 02\. Narrow Band Scanner
@@ -185,4 +185,5 @@ These changes will do a lot for stretching out your career.
 09\. Full Convertor
 
 Resource Exploitation was stretched out in general to make progression more granular. Previously all the tech existed in only 2 nodes. It now resides across 4 nodes.
+
 Scanning technologies become available before small inefficient extraction techs, which become available before large efficient extraction techs.
