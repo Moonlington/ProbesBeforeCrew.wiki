@@ -105,7 +105,7 @@ Science
 
 *A couple quick notes when reading this chart:*
 The chart is sorted by PBC's least-to-most paying experiments.
-The list numbers next to each experiment name represents the order of least-to-most paying experiments *as they are in vanilla, *so you can see how things were moved.
+The list numbers next to each experiment name represents the order of least-to-most paying experiments *as they are in vanilla*, so you can see how things were moved.
 The 'occur' is just my psuedo method of measuring how often each experiment can be done in the universe, and was just used to quickly compare ratios.
 
 There are a total of 13 vanilla science experiments that can be run. Only 4 of them need a Kerbal present to run, *and yet 2 of them have the lowest yields in the game*. The "Kerbal Needed" premium wasn't paying our hard working astronauts enough. With this mods intention of making crewed flights more meaningful, science reward values have been re-balanced to result in a larger percentage of the "total science point pool" belonging to those 4 experiments. (Crew Report, EVA Report, Surface Sample, Asteroid Sample). More importance/reward was given to experiments that are more difficult to integrate into the craft design (Goo, Materials Lab, Infrared).
